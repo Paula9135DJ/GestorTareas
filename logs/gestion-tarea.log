@@ -1,0 +1,5 @@
+2026-02-20 22:55:27.696 [main] INFO  com.paula.service.TareaService - Tarea registrada exitosamente 
+2026-02-20 23:04:38.416 [main] INFO  com.paula.service.TareaService - Tarea registrada exitosamente 
+2026-02-20 23:04:46.532 [main] INFO  com.paula.service.TareaService - Listando tareas
+2026-02-20 23:04:54.102 [main] INFO  com.paula.service.TareaService - Tarea completada
+2026-02-20 23:04:58.449 [main] INFO  com.paula.service.TareaService - Listando tareas
